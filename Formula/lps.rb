@@ -1,6 +1,8 @@
 class Lps < Formula
   desc "Add Content Credentials to PDFs, photos, and videos with Lens Proof Sign"
   homepage "https://github.com/lensproof/lps-cli"
+  # Needed: on Linux, brew scans "64" from the arm64 and amd64 archive names.
+  version "0.1.0"
   license "Apache-2.0"
 
   on_macos do
