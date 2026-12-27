@@ -2,28 +2,28 @@ class Lps < Formula
   desc "Add Content Credentials to PDFs, photos, and videos with Lens Proof Sign"
   homepage "https://github.com/lensproof/lps-cli"
   # Needed: on Linux, brew scans "64" from the arm64 and amd64 archive names.
-  version "0.2.2"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/lensproof/lps-cli/releases/download/v0.2.2/lps_0.2.2_darwin_arm64.tar.gz"
-      sha256 "88fbe6963ed303b2e881ad1eef13c1c13dad72c1c4836d72da256c7392eb0697"
+      url "https://github.com/lensproof/lps-cli/releases/download/v0.3.0/lps_0.3.0_darwin_arm64.tar.gz"
+      sha256 "2e6cbce56bf4bf47aed79ffa3ff379c376d112b83d92e1fa80dc37640cf341aa"
     end
     on_intel do
-      url "https://github.com/lensproof/lps-cli/releases/download/v0.2.2/lps_0.2.2_darwin_amd64.tar.gz"
-      sha256 "09a02fe41a5d6cdefde5121bb34f4504ee941cae26da69c8ad4d1e596e217cce"
+      url "https://github.com/lensproof/lps-cli/releases/download/v0.3.0/lps_0.3.0_darwin_amd64.tar.gz"
+      sha256 "3a5a0158ba530a4287a0da75641ad7ca6b0b7a95493cdcb6cba4c2c50059ed63"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lensproof/lps-cli/releases/download/v0.2.2/lps_0.2.2_linux_arm64.tar.gz"
-      sha256 "eb17af387785d57a7b83620c75a943cd09dee2cb61cacdcc688828dc1a99cfca"
+      url "https://github.com/lensproof/lps-cli/releases/download/v0.3.0/lps_0.3.0_linux_arm64.tar.gz"
+      sha256 "a088dc761f9b58aab3b6f625089227bd261c88d796c425217f5ff41ada913649"
     end
     on_intel do
-      url "https://github.com/lensproof/lps-cli/releases/download/v0.2.2/lps_0.2.2_linux_amd64.tar.gz"
-      sha256 "c66335b4957f9df09e932f290d5a6d89def33124335a0e3155caefb8677cd232"
+      url "https://github.com/lensproof/lps-cli/releases/download/v0.3.0/lps_0.3.0_linux_amd64.tar.gz"
+      sha256 "409f37dadd01d31ce9f164bdbe05517c5a7b038a9dc5f40218ea2194d6da2466"
     end
   end
 
